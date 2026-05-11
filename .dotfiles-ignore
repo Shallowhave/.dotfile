@@ -1,0 +1,12 @@
+.ssh/
+.gnupg/
+.aws/
+.kube/
+.docker/
+.cache/
+.local/share/
+.local/state/
+.npmrc
+.pypirc
+.config/rclone/rclone.conf
+.secrets/
